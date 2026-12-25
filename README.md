@@ -21,3 +21,5 @@ Technologies Used
 • Monte Carlo Simulation
 
 Project Type: Mathematical Simulation
+
+![Project Preview](photo_5866213539045905656_y.jpg.png)
